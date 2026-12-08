@@ -1,0 +1,304 @@
+{
+  "roles": [
+    {
+      "role_id": "frontend_developer",
+      "role_title": "Frontend Developer",
+      "domain_id": "frontend_development",
+      "description": "Builds accessible, responsive, interactive web applications using semantic HTML, modern CSS, JavaScript, React, API integration, and performance optimization.",
+      "requirements": [
+        {
+          "topic": "Semantic HTML & Accessibility",
+          "required_level": "intermediate",
+          "minimum_score": 75.0,
+          "importance_weight": 1.2,
+          "description": "Craft semantic document landmarks, accessible forms, keyboard focus flows, and WCAG AA compliance."
+        },
+        {
+          "topic": "CSS Layout & Responsive Design",
+          "required_level": "intermediate",
+          "minimum_score": 75.0,
+          "importance_weight": 1.2,
+          "description": "Design fluid multi-device layouts using Flexbox, CSS Grid, responsive breakpoints, and maintainable sizing."
+        },
+        {
+          "topic": "JavaScript Fundamentals & DOM",
+          "required_level": "intermediate",
+          "minimum_score": 80.0,
+          "importance_weight": 1.4,
+          "description": "Apply closures, async Promises, DOM manipulation, event delegation, and modern ES6+ patterns."
+        },
+        {
+          "topic": "Component Architecture (React)",
+          "required_level": "advanced",
+          "minimum_score": 80.0,
+          "importance_weight": 1.4,
+          "description": "Architect reusable React components, props, hooks, and clean state management."
+        },
+        {
+          "topic": "API Integration & Async State",
+          "required_level": "intermediate",
+          "minimum_score": 70.0,
+          "importance_weight": 1.1,
+          "description": "Handle REST fetch lifecycles, loading/error states, cancellation, and data validation."
+        },
+        {
+          "topic": "Testing & Web Performance",
+          "required_level": "intermediate",
+          "minimum_score": 65.0,
+          "importance_weight": 0.9,
+          "description": "Measure Core Web Vitals, apply lazy loading and code splitting, and verify UI reliability."
+        }
+      ]
+    },
+    {
+      "role_id": "ui_engineer",
+      "role_title": "UI Engineer",
+      "domain_id": "frontend_development",
+      "description": "Bridges visual design systems and production frontend engineering with strong accessibility, CSS architecture, and component library precision.",
+      "requirements": [
+        {
+          "topic": "Semantic HTML & Accessibility",
+          "required_level": "advanced",
+          "minimum_score": 85.0,
+          "importance_weight": 1.4,
+          "description": "Engineer ARIA-compliant interactive primitives and keyboard-accessible design system components."
+        },
+        {
+          "topic": "CSS Layout & Responsive Design",
+          "required_level": "advanced",
+          "minimum_score": 85.0,
+          "importance_weight": 1.4,
+          "description": "Implement token-driven styling systems, fluid grids, and pixel-accurate responsive layouts."
+        },
+        {
+          "topic": "JavaScript Fundamentals & DOM",
+          "required_level": "intermediate",
+          "minimum_score": 75.0,
+          "importance_weight": 1.1,
+          "description": "Build interactive browser behaviors cleanly without layout thrashing."
+        },
+        {
+          "topic": "Component Architecture (React)",
+          "required_level": "advanced",
+          "minimum_score": 80.0,
+          "importance_weight": 1.3,
+          "description": "Develop composable component APIs and scalable design-system UI libraries."
+        },
+        {
+          "topic": "API Integration & Async State",
+          "required_level": "beginner",
+          "minimum_score": 60.0,
+          "importance_weight": 0.8,
+          "description": "Connect UI components cleanly to asynchronous data states."
+        },
+        {
+          "topic": "Testing & Web Performance",
+          "required_level": "intermediate",
+          "minimum_score": 75.0,
+          "importance_weight": 1.0,
+          "description": "Prevent visual regressions and keep interaction latency low."
+        }
+      ]
+    },
+    {
+      "role_id": "web_application_developer",
+      "role_title": "Web Application Developer",
+      "domain_id": "frontend_development",
+      "description": "Focuses on data-driven web apps, stateful workflows, REST API orchestration, and production performance.",
+      "requirements": [
+        {
+          "topic": "Semantic HTML & Accessibility",
+          "required_level": "intermediate",
+          "minimum_score": 70.0,
+          "importance_weight": 1.0,
+          "description": "Structure accessible multi-view application forms and landmarks."
+        },
+        {
+          "topic": "CSS Layout & Responsive Design",
+          "required_level": "intermediate",
+          "minimum_score": 70.0,
+          "importance_weight": 1.0,
+          "description": "Build responsive application shells, tables, and dashboards."
+        },
+        {
+          "topic": "JavaScript Fundamentals & DOM",
+          "required_level": "advanced",
+          "minimum_score": 85.0,
+          "importance_weight": 1.4,
+          "description": "Master event loop execution, modules, and clean state transformations."
+        },
+        {
+          "topic": "Component Architecture (React)",
+          "required_level": "advanced",
+          "minimum_score": 80.0,
+          "importance_weight": 1.3,
+          "description": "Structure multi-route client applications and predictable state updates."
+        },
+        {
+          "topic": "API Integration & Async State",
+          "required_level": "advanced",
+          "minimum_score": 85.0,
+          "importance_weight": 1.4,
+          "description": "Prevent race conditions, handle error boundaries, and manage asynchronous caching."
+        },
+        {
+          "topic": "Testing & Web Performance",
+          "required_level": "intermediate",
+          "minimum_score": 75.0,
+          "importance_weight": 1.1,
+          "description": "Optimize route bundle splitting and write automated UI workflow checks."
+        }
+      ]
+    },
+    {
+      "role_id": "ui_ux_designer",
+      "role_title": "UI/UX Designer",
+      "domain_id": "ui_ux_design",
+      "description": "Designs intuitive, accessible digital experiences from user research and information architecture to wireframes, design systems, and usability testing.",
+      "requirements": [
+        {
+          "topic": "Design Thinking & User Research",
+          "required_level": "intermediate",
+          "minimum_score": 75.0,
+          "importance_weight": 1.2,
+          "description": "Conduct unbiased user interviews, empathy mapping, and problem framing."
+        },
+        {
+          "topic": "Information Architecture & User Flows",
+          "required_level": "intermediate",
+          "minimum_score": 75.0,
+          "importance_weight": 1.2,
+          "description": "Organize navigation hierarchies using card sorting, Hick's Law, and progressive disclosure."
+        },
+        {
+          "topic": "Wireframing & Low-Fidelity Prototyping",
+          "required_level": "intermediate",
+          "minimum_score": 75.0,
+          "importance_weight": 1.2,
+          "description": "Iterate rapidly on user flows, Auto Layout frames, and edge/error screen states."
+        },
+        {
+          "topic": "Visual Design, Typography & Color Systems",
+          "required_level": "advanced",
+          "minimum_score": 80.0,
+          "importance_weight": 1.3,
+          "description": "Establish visual hierarchy, WCAG AA contrast ratios, and semantic design tokens."
+        },
+        {
+          "topic": "Design Systems & Component Libraries",
+          "required_level": "intermediate",
+          "minimum_score": 75.0,
+          "importance_weight": 1.2,
+          "description": "Maintain reusable component variants and collaborate smoothly during developer handoff."
+        },
+        {
+          "topic": "Usability Testing & Accessibility (WCAG)",
+          "required_level": "intermediate",
+          "minimum_score": 75.0,
+          "importance_weight": 1.2,
+          "description": "Facilitate task-based usability tests and synthesize accessibility & UX priorities."
+        }
+      ]
+    },
+    {
+      "role_id": "product_designer",
+      "role_title": "Product Designer",
+      "domain_id": "ui_ux_design",
+      "description": "Owns end-to-end product problem discovery, workflow architecture, scalable design systems, and evidence-backed validation.",
+      "requirements": [
+        {
+          "topic": "Design Thinking & User Research",
+          "required_level": "advanced",
+          "minimum_score": 85.0,
+          "importance_weight": 1.4,
+          "description": "Lead generative discovery and connect product strategy to verified user needs."
+        },
+        {
+          "topic": "Information Architecture & User Flows",
+          "required_level": "advanced",
+          "minimum_score": 80.0,
+          "importance_weight": 1.3,
+          "description": "Simplify complex multi-step journeys with progressive disclosure."
+        },
+        {
+          "topic": "Wireframing & Low-Fidelity Prototyping",
+          "required_level": "intermediate",
+          "minimum_score": 75.0,
+          "importance_weight": 1.1,
+          "description": "Validate product flows early across happy paths and recovery edge cases."
+        },
+        {
+          "topic": "Visual Design, Typography & Color Systems",
+          "required_level": "intermediate",
+          "minimum_score": 75.0,
+          "importance_weight": 1.1,
+          "description": "Apply clear visual hierarchy and accessible typography/color scales."
+        },
+        {
+          "topic": "Design Systems & Component Libraries",
+          "required_level": "advanced",
+          "minimum_score": 80.0,
+          "importance_weight": 1.3,
+          "description": "Govern cross-team design tokens and shared Figma/code component libraries."
+        },
+        {
+          "topic": "Usability Testing & Accessibility (WCAG)",
+          "required_level": "advanced",
+          "minimum_score": 80.0,
+          "importance_weight": 1.3,
+          "description": "Prioritize usability findings by task severity and frequency across participants."
+        }
+      ]
+    },
+    {
+      "role_id": "interaction_designer",
+      "role_title": "Interaction Designer",
+      "domain_id": "ui_ux_design",
+      "description": "Specializes in intuitive task flows, micro-interactions, responsive prototyping, and inclusive usability testing.",
+      "requirements": [
+        {
+          "topic": "Design Thinking & User Research",
+          "required_level": "intermediate",
+          "minimum_score": 70.0,
+          "importance_weight": 1.0,
+          "description": "Translate user mental models into responsive interaction patterns."
+        },
+        {
+          "topic": "Information Architecture & User Flows",
+          "required_level": "advanced",
+          "minimum_score": 85.0,
+          "importance_weight": 1.4,
+          "description": "Design friction-free navigation flows grounded in cognitive UX laws."
+        },
+        {
+          "topic": "Wireframing & Low-Fidelity Prototyping",
+          "required_level": "advanced",
+          "minimum_score": 85.0,
+          "importance_weight": 1.4,
+          "description": "Build interactive prototypes covering loading, empty, error, and confirmation states."
+        },
+        {
+          "topic": "Visual Design, Typography & Color Systems",
+          "required_level": "intermediate",
+          "minimum_score": 75.0,
+          "importance_weight": 1.1,
+          "description": "Use contrast, spacing, and visual affordances to clarify interactive states."
+        },
+        {
+          "topic": "Design Systems & Component Libraries",
+          "required_level": "intermediate",
+          "minimum_score": 75.0,
+          "importance_weight": 1.1,
+          "description": "Document stateful component variants (hover, focus, disabled, error)."
+        },
+        {
+          "topic": "Usability Testing & Accessibility (WCAG)",
+          "required_level": "advanced",
+          "minimum_score": 80.0,
+          "importance_weight": 1.3,
+          "description": "Verify keyboard/assistive usability and non-color error feedback."
+        }
+      ]
+    }
+  ]
+}

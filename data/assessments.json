@@ -1,0 +1,510 @@
+{
+  "frontend_development": [
+    {
+      "question_id": "FE-Q-HTML-B",
+      "topic": "Semantic HTML & Accessibility",
+      "difficulty": "beginner",
+      "prompt": "Which HTML5 element best represents the primary navigation links of a web page?",
+      "options": [
+        "<div class='nav'>",
+        "<nav>",
+        "<section>",
+        "<aside>"
+      ],
+      "correct_option": "<nav>",
+      "explanation": "The <nav> landmark element communicates primary navigation regions to browsers and screen readers."
+    },
+    {
+      "question_id": "FE-Q-HTML-I",
+      "topic": "Semantic HTML & Accessibility",
+      "difficulty": "intermediate",
+      "prompt": "What is the most accessible way to associate a text label with an <input id='email'> form control?",
+      "options": [
+        "Place a <span> next to the input",
+        "Use the placeholder attribute instead of a label",
+        "Use <label for='email'>Email</label>",
+        "Add a title attribute only"
+      ],
+      "correct_option": "Use <label for='email'>Email</label>",
+      "explanation": "Explicit <label for='...'> bindings enlarge click targets and allow assistive technologies to announce the field."
+    },
+    {
+      "question_id": "FE-Q-HTML-A",
+      "topic": "Semantic HTML & Accessibility",
+      "difficulty": "advanced",
+      "prompt": "When building a custom modal dialog, which ARIA and keyboard behavior is required for WCAG compliance?",
+      "options": [
+        "Use aria-hidden='true' on the modal itself",
+        "Trap keyboard focus inside the modal and restore focus to the trigger on close",
+        "Disable the Escape key so users do not accidentally close it",
+        "Use role='banner' on the modal container"
+      ],
+      "correct_option": "Trap keyboard focus inside the modal and restore focus to the trigger on close",
+      "explanation": "Accessible dialogs manage focus trapping, Escape key dismissal, aria-modal='true', and focus restoration."
+    },
+    {
+      "question_id": "FE-Q-CSS-B",
+      "topic": "CSS Layout & Responsive Design",
+      "difficulty": "beginner",
+      "prompt": "Which CSS property turns an element into a Flexbox container so its direct children align in a row or column?",
+      "options": [
+        "position: flex;",
+        "display: flex;",
+        "float: flex;",
+        "align-items: flex;"
+      ],
+      "correct_option": "display: flex;",
+      "explanation": "Setting display: flex establishes a flex formatting context for direct child items."
+    },
+    {
+      "question_id": "FE-Q-CSS-I",
+      "topic": "CSS Layout & Responsive Design",
+      "difficulty": "intermediate",
+      "prompt": "In CSS Grid, what does 'grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));' accomplish?",
+      "options": [
+        "Creates a fixed 240px single column layout",
+        "Responsive columns that wrap automatically while staying at least 240px wide",
+        "Forces all rows to equal 240px height",
+        "Hides columns narrower than 240px"
+      ],
+      "correct_option": "Responsive columns that wrap automatically while staying at least 240px wide",
+      "explanation": "repeat(auto-fit, minmax(240px, 1fr)) creates fluid responsive grids without extra media queries."
+    },
+    {
+      "question_id": "FE-Q-CSS-A",
+      "topic": "CSS Layout & Responsive Design",
+      "difficulty": "advanced",
+      "prompt": "Why is 'box-sizing: border-box;' preferred in modern responsive CSS architectures?",
+      "options": [
+        "It prevents margins from collapsing",
+        "Padding and borders are included inside the declared width and height",
+        "It automatically enables GPU compositing",
+        "It increases CSS selector specificity"
+      ],
+      "correct_option": "Padding and borders are included inside the declared width and height",
+      "explanation": "border-box makes percentage and grid/flex sizing predictable because padding and border do not expand element dimensions."
+    },
+    {
+      "question_id": "FE-Q-JS-B",
+      "topic": "JavaScript Fundamentals & DOM",
+      "difficulty": "beginner",
+      "prompt": "Which DOM method selects the first element matching a CSS selector such as '.card-title'?",
+      "options": [
+        "document.getElementsByClass('.card-title')",
+        "document.querySelector('.card-title')",
+        "document.selectFirst('.card-title')",
+        "window.findElement('.card-title')"
+      ],
+      "correct_option": "document.querySelector('.card-title')",
+      "explanation": "document.querySelector returns the first Element within the document matching the specified selector."
+    },
+    {
+      "question_id": "FE-Q-JS-I",
+      "topic": "JavaScript Fundamentals & DOM",
+      "difficulty": "intermediate",
+      "prompt": "What is the main advantage of event delegation on a parent <ul> instead of attaching listeners to 100 <li> items?",
+      "options": [
+        "It disables event bubbling",
+        "A single listener handles dynamic child clicks via event.target bubbling",
+        "It converts synchronous clicks into Promises",
+        "It prevents default browser scrolling"
+      ],
+      "correct_option": "A single listener handles dynamic child clicks via event.target bubbling",
+      "explanation": "Event delegation lowers memory overhead and works automatically for dynamically inserted child elements."
+    },
+    {
+      "question_id": "FE-Q-JS-A",
+      "topic": "JavaScript Fundamentals & DOM",
+      "difficulty": "advanced",
+      "prompt": "In JavaScript's event loop, which queue executes immediately after the current call stack clears and before the next macrotask?",
+      "options": [
+        "setTimeout callback queue",
+        "Microtask queue (e.g., resolved Promise .then callbacks)",
+        "requestAnimationFrame queue only",
+        "Web Worker message queue"
+      ],
+      "correct_option": "Microtask queue (e.g., resolved Promise .then callbacks)",
+      "explanation": "Microtasks such as Promise reactions drain completely before the event loop moves to the next macrotask."
+    },
+    {
+      "question_id": "FE-Q-REACT-B",
+      "topic": "Component Architecture (React)",
+      "difficulty": "beginner",
+      "prompt": "In React, how does a parent component pass read-only data down to a child component?",
+      "options": [
+        "Via props",
+        "Via localStorage",
+        "Via direct DOM mutation",
+        "Via CSS custom properties"
+      ],
+      "correct_option": "Via props",
+      "explanation": "Props flow unidirectionally from parent to child components in React."
+    },
+    {
+      "question_id": "FE-Q-REACT-I",
+      "topic": "Component Architecture (React)",
+      "difficulty": "intermediate",
+      "prompt": "Why should list items rendered with Array.map() in React receive a stable unique 'key' prop rather than an array index?",
+      "options": [
+        "To style odd and even rows automatically",
+        "So React can accurately reconcile additions, removals, and reordered items",
+        "Because JSX throws a syntax error without numeric IDs",
+        "To cache HTTP responses"
+      ],
+      "correct_option": "So React can accurately reconcile additions, removals, and reordered items",
+      "explanation": "Stable keys preserve component state and prevent bugs when list items are reordered or deleted."
+    },
+    {
+      "question_id": "FE-Q-REACT-A",
+      "topic": "Component Architecture (React)",
+      "difficulty": "advanced",
+      "prompt": "When should you return a cleanup function from a React useEffect hook?",
+      "options": [
+        "On every render to reset state variables to null",
+        "When subscribing to timers, WebSockets, or event listeners to avoid memory leaks",
+        "Only inside class components",
+        "Whenever passing props to a child"
+      ],
+      "correct_option": "When subscribing to timers, WebSockets, or event listeners to avoid memory leaks",
+      "explanation": "Effect cleanup functions unsubscribe or abort stale side effects before re-running or unmounting."
+    },
+    {
+      "question_id": "FE-Q-API-B",
+      "topic": "API Integration & Async State",
+      "difficulty": "beginner",
+      "prompt": "Which HTTP status code indicates a successful GET request returning JSON data?",
+      "options": [
+        "200 OK",
+        "301 Moved Permanently",
+        "404 Not Found",
+        "500 Internal Server Error"
+      ],
+      "correct_option": "200 OK",
+      "explanation": "200 OK indicates the HTTP request succeeded and returned the requested resource."
+    },
+    {
+      "question_id": "FE-Q-API-I",
+      "topic": "API Integration & Async State",
+      "difficulty": "intermediate",
+      "prompt": "Why must you check 'response.ok' when using the browser fetch() API?",
+      "options": [
+        "fetch() only rejects on network failures, not on HTTP 404 or 500 responses",
+        "response.ok automatically parses JSON",
+        "fetch() retries 500 errors infinitely otherwise",
+        "response.ok sets CORS headers"
+      ],
+      "correct_option": "fetch() only rejects on network failures, not on HTTP 404 or 500 responses",
+      "explanation": "Checking response.ok ensures HTTP error statuses are handled explicitly instead of parsing error payloads as valid data."
+    },
+    {
+      "question_id": "FE-Q-API-A",
+      "topic": "API Integration & Async State",
+      "difficulty": "advanced",
+      "prompt": "How do you prevent race conditions when fast user typing triggers multiple overlapping search API requests?",
+      "options": [
+        "Use synchronous XMLHttpRequest",
+        "Debounce input and cancel superseded requests with AbortController",
+        "Increase server timeout to 120 seconds",
+        "Store every response in window.name"
+      ],
+      "correct_option": "Debounce input and cancel superseded requests with AbortController",
+      "explanation": "Debouncing reduces unnecessary requests and AbortController prevents older responses from overwriting newer state."
+    },
+    {
+      "question_id": "FE-Q-PERF-B",
+      "topic": "Testing & Web Performance",
+      "difficulty": "beginner",
+      "prompt": "Which HTML attribute helps defer loading off-screen images until the user scrolls near them?",
+      "options": [
+        "loading='lazy'",
+        "defer='image'",
+        "async='true'",
+        "preload='none'"
+      ],
+      "correct_option": "loading='lazy'",
+      "explanation": "Native lazy loading (loading='lazy') reduces initial page weight and speeds up initial render."
+    },
+    {
+      "question_id": "FE-Q-PERF-I",
+      "topic": "Testing & Web Performance",
+      "difficulty": "intermediate",
+      "prompt": "Which Core Web Vital measures visual stability and unexpected layout jumps while a page loads?",
+      "options": [
+        "LCP (Largest Contentful Paint)",
+        "CLS (Cumulative Layout Shift)",
+        "TTFB (Time to First Byte)",
+        "FCP (First Contentful Paint)"
+      ],
+      "correct_option": "CLS (Cumulative Layout Shift)",
+      "explanation": "CLS quantifies unexpected movement of visible elements during page load."
+    },
+    {
+      "question_id": "FE-Q-PERF-A",
+      "topic": "Testing & Web Performance",
+      "difficulty": "advanced",
+      "prompt": "Which technique reduces initial JavaScript bundle size for routes a user has not visited yet?",
+      "options": [
+        "Inlining all libraries into index.html",
+        "Route-based code splitting with dynamic import()",
+        "Disabling HTTP compression",
+        "Duplicating polyfills per component"
+      ],
+      "correct_option": "Route-based code splitting with dynamic import()",
+      "explanation": "Dynamic import() splits bundles into smaller chunks loaded on demand, improving INP and LCP."
+    }
+  ],
+  "ui_ux_design": [
+    {
+      "question_id": "UX-Q-RES-B",
+      "topic": "Design Thinking & User Research",
+      "difficulty": "beginner",
+      "prompt": "What is the primary goal of the 'Empathize' stage in Design Thinking?",
+      "options": [
+        "Write final production CSS",
+        "Understand users' real needs, behaviors, and pain points through observation and interviews",
+        "Pick brand font pairings",
+        "Deploy the app to production"
+      ],
+      "correct_option": "Understand users' real needs, behaviors, and pain points through observation and interviews",
+      "explanation": "Design Thinking starts by gathering real user insights before jumping to solutions."
+    },
+    {
+      "question_id": "UX-Q-RES-I",
+      "topic": "Design Thinking & User Research",
+      "difficulty": "intermediate",
+      "prompt": "What is the key difference between generative user research and evaluative user research?",
+      "options": [
+        "Generative research discovers user needs early; evaluative research tests existing concepts or prototypes",
+        "Generative research uses AI tools only",
+        "Evaluative research only measures server uptime",
+        "There is no difference between them"
+      ],
+      "correct_option": "Generative research discovers user needs early; evaluative research tests existing concepts or prototypes",
+      "explanation": "Generative research defines the right problem to solve, while evaluative research validates whether a solution works."
+    },
+    {
+      "question_id": "UX-Q-RES-A",
+      "topic": "Design Thinking & User Research",
+      "difficulty": "advanced",
+      "prompt": "When writing user interview questions, why should you avoid leading questions like 'Wouldn't you love a faster checkout button?'",
+      "options": [
+        "They shorten interview transcripts",
+        "They introduce confirmation bias and distort authentic user behavior",
+        "They require statistical p-values",
+        "They violate Figma export rules"
+      ],
+      "correct_option": "They introduce confirmation bias and distort authentic user behavior",
+      "explanation": "Open-ended, neutral questions uncover real past behavior instead of polite agreement."
+    },
+    {
+      "question_id": "UX-Q-IA-B",
+      "topic": "Information Architecture & User Flows",
+      "difficulty": "beginner",
+      "prompt": "Which UX research method asks participants to group labeled topics into categories that make sense to them?",
+      "options": [
+        "Card sorting",
+        "A/B color testing",
+        "Pixel snapping",
+        "Load balancing"
+      ],
+      "correct_option": "Card sorting",
+      "explanation": "Card sorting reveals users' mental models to inform clear navigation hierarchies."
+    },
+    {
+      "question_id": "UX-Q-IA-I",
+      "topic": "Information Architecture & User Flows",
+      "difficulty": "intermediate",
+      "prompt": "According to Hick's Law, what happens when a navigation menu presents too many simultaneous choices?",
+      "options": [
+        "Users decide faster due to variety",
+        "Decision time and cognitive load increase",
+        "Color contrast improves",
+        "Form validation becomes unnecessary"
+      ],
+      "correct_option": "Decision time and cognitive load increase",
+      "explanation": "Hick's Law states that the time to make a decision grows logarithmically with the number and complexity of choices."
+    },
+    {
+      "question_id": "UX-Q-IA-A",
+      "topic": "Information Architecture & User Flows",
+      "difficulty": "advanced",
+      "prompt": "How does progressive disclosure improve complex multi-step workflows?",
+      "options": [
+        "It hides critical error messages permanently",
+        "It shows only essential options upfront and reveals advanced controls when needed",
+        "It removes breadcrumbs from all pages",
+        "It forces every form onto a single scrolling screen"
+      ],
+      "correct_option": "It shows only essential options upfront and reveals advanced controls when needed",
+      "explanation": "Progressive disclosure reduces cognitive overload for novices while preserving power for advanced users."
+    },
+    {
+      "question_id": "UX-Q-WIRE-B",
+      "topic": "Wireframing & Low-Fidelity Prototyping",
+      "difficulty": "beginner",
+      "prompt": "Why are low-fidelity wireframes intentionally kept grayscale and minimal?",
+      "options": [
+        "To keep feedback focused on structure, layout, and user flow rather than colors or branding",
+        "Because design tools do not support color in wireframes",
+        "To reduce PNG file sizes",
+        "To replace usability testing"
+      ],
+      "correct_option": "To keep feedback focused on structure, layout, and user flow rather than colors or branding",
+      "explanation": "Low-fidelity wireframes allow rapid iteration on hierarchy and flows before visual polish."
+    },
+    {
+      "question_id": "UX-Q-WIRE-I",
+      "topic": "Wireframing & Low-Fidelity Prototyping",
+      "difficulty": "intermediate",
+      "prompt": "In Figma, what does Auto Layout enable when designing responsive UI cards and buttons?",
+      "options": [
+        "Automatic SQL database generation",
+        "Dynamic resizing, consistent padding, and spacing rules as content changes",
+        "Exporting directly to PDF print plates",
+        "Encrypting prototype URLs"
+      ],
+      "correct_option": "Dynamic resizing, consistent padding, and spacing rules as content changes",
+      "explanation": "Auto Layout mirrors CSS Flexbox behaviors so components adapt cleanly across screen sizes and text lengths."
+    },
+    {
+      "question_id": "UX-Q-WIRE-A",
+      "topic": "Wireframing & Low-Fidelity Prototyping",
+      "difficulty": "advanced",
+      "prompt": "When prototyping a realistic end-to-end flow, which screen states are essential alongside the 'happy path'?",
+      "options": [
+        "Only dark mode screens",
+        "Empty states, loading states, inline validation errors, and confirmation states",
+        "Only the login screen",
+        "Marketing hero banners"
+      ],
+      "correct_option": "Empty states, loading states, inline validation errors, and confirmation states",
+      "explanation": "Edge and error states determine real-world usability and developer handoff completeness."
+    },
+    {
+      "question_id": "UX-Q-VIS-B",
+      "topic": "Visual Design, Typography & Color Systems",
+      "difficulty": "beginner",
+      "prompt": "What is the primary purpose of visual hierarchy in UI design?",
+      "options": [
+        "Use as many font families as possible",
+        "Guide the user's eye in order of importance using size, weight, contrast, and spacing",
+        "Fill every pixel with decorative gradients",
+        "Center-align all body paragraphs"
+      ],
+      "correct_option": "Guide the user's eye in order of importance using size, weight, contrast, and spacing",
+      "explanation": "Clear hierarchy makes interfaces scannable and directs attention to primary actions."
+    },
+    {
+      "question_id": "UX-Q-VIS-I",
+      "topic": "Visual Design, Typography & Color Systems",
+      "difficulty": "intermediate",
+      "prompt": "Under WCAG 2.1 AA, what is the minimum contrast ratio required for normal body text against its background?",
+      "options": [
+        "2.0 : 1",
+        "3.0 : 1",
+        "4.5 : 1",
+        "10.0 : 1"
+      ],
+      "correct_option": "4.5 : 1",
+      "explanation": "WCAG AA requires at least 4.5:1 contrast for normal text and 3:1 for large text."
+    },
+    {
+      "question_id": "UX-Q-VIS-A",
+      "topic": "Visual Design, Typography & Color Systems",
+      "difficulty": "advanced",
+      "prompt": "Why do modern design systems separate primitive color tokens (e.g., blue-600) from semantic tokens (e.g., color-action-primary)?",
+      "options": [
+        "To double the CSS file size",
+        "To allow theme switching, dark mode, and accessibility updates without rewriting component styles",
+        "To disable design review comments",
+        "To restrict typography to monospace fonts"
+      ],
+      "correct_option": "To allow theme switching, dark mode, and accessibility updates without rewriting component styles",
+      "explanation": "Semantic tokens decouple intent from raw hex values, enabling maintainable multi-theme systems."
+    },
+    {
+      "question_id": "UX-Q-SYS-B",
+      "topic": "Design Systems & Component Libraries",
+      "difficulty": "beginner",
+      "prompt": "What is a Design System?",
+      "options": [
+        "A single static JPEG mockup",
+        "A shared library of reusable UI components, design tokens, and usage guidelines",
+        "A backend Python testing framework",
+        "An email marketing template"
+      ],
+      "correct_option": "A shared library of reusable UI components, design tokens, and usage guidelines",
+      "explanation": "Design systems align designers and engineers around consistent, documented building blocks."
+    },
+    {
+      "question_id": "UX-Q-SYS-I",
+      "topic": "Design Systems & Component Libraries",
+      "difficulty": "intermediate",
+      "prompt": "In Figma, why are component properties and variants used for buttons (Primary, Secondary, Disabled, Hover)?",
+      "options": [
+        "To create separate unlinked files for every state",
+        "To maintain one single source of truth with predictable states across all screens",
+        "To bypass design reviews",
+        "To convert vector icons into raster bitmaps"
+      ],
+      "correct_option": "To maintain one single source of truth with predictable states across all screens",
+      "explanation": "Variants centralize component behavior and prevent visual drift across product teams."
+    },
+    {
+      "question_id": "UX-Q-SYS-A",
+      "topic": "Design Systems & Component Libraries",
+      "difficulty": "advanced",
+      "prompt": "What ensures a design system stays synchronized between Figma designers and frontend React engineers?",
+      "options": [
+        "Sharing screenshots over email",
+        "Versioned design tokens, shared component APIs, accessibility specs, and governance",
+        "Locking the component library permanently after v1",
+        "Removing documentation from Storybook"
+      ],
+      "correct_option": "Versioned design tokens, shared component APIs, accessibility specs, and governance",
+      "explanation": "Token pipelines, aligned prop naming, and governance keep design and code synchronized."
+    },
+    {
+      "question_id": "UX-Q-TEST-B",
+      "topic": "Usability Testing & Accessibility (WCAG)",
+      "difficulty": "beginner",
+      "prompt": "During a usability test, what should a facilitator primarily observe?",
+      "options": [
+        "Where the participant hesitates, makes errors, or succeeds while completing realistic tasks",
+        "Whether the participant compliments the designer's favorite color",
+        "How quickly the facilitator can explain every button",
+        "Only browser console warnings"
+      ],
+      "correct_option": "Where the participant hesitates, makes errors, or succeeds while completing realistic tasks",
+      "explanation": "Observing actual task completion reveals friction points without leading the user."
+    },
+    {
+      "question_id": "UX-Q-TEST-I",
+      "topic": "Usability Testing & Accessibility (WCAG)",
+      "difficulty": "intermediate",
+      "prompt": "Why should you never rely solely on color alone (e.g., red vs. green border) to indicate a form error?",
+      "options": [
+        "Users with color vision deficiency or screen readers may miss color-only cues",
+        "Red borders slow down CSS rendering",
+        "Browsers do not render green borders",
+        "Error messages cannot be translated"
+      ],
+      "correct_option": "Users with color vision deficiency or screen readers may miss color-only cues",
+      "explanation": "WCAG requires pairing color with clear icons, text messages, and semantic ARIA attributes."
+    },
+    {
+      "question_id": "UX-Q-TEST-A",
+      "topic": "Usability Testing & Accessibility (WCAG)",
+      "difficulty": "advanced",
+      "prompt": "When synthesizing usability test findings across 5–8 participants, how should issues be prioritized?",
+      "options": [
+        "By alphabetical order of screen names",
+        "By severity (task-blocking impact) combined with frequency across participants",
+        "By fixing only cosmetic spacing first",
+        "By discarding issues mentioned by fewer than 100 users"
+      ],
+      "correct_option": "By severity (task-blocking impact) combined with frequency across participants",
+      "explanation": "Prioritizing by impact and frequency ensures critical blockers are fixed before minor polish."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# Python & Streamlit
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.streamlit/secrets.toml
+
+# SQLite & Local Logs
+*.db
+*.sqlite
+*.sqlite3
+database/*.db
+logs/

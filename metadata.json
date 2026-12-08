@@ -1,0 +1,6 @@
+{
+  "name": "LearnMate – Agentic Course Pathway Coach",
+  "description": "Personalized agentic course pathway coaching platform built with Python, Streamlit, SQLite, IBM watsonx.ai (Granite), and IBM watsonx Orchestrate.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

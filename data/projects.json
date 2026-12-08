@@ -1,0 +1,181 @@
+{
+  "projects": [
+    {
+      "project_id": "PRJ-FE-01",
+      "title": "Accessible Semantic Portfolio Landing Page",
+      "domain_id": "frontend_development",
+      "complexity_level": "starter",
+      "target_skills": [
+        "Semantic HTML & Accessibility",
+        "CSS Layout & Responsive Design"
+      ],
+      "prerequisite_courses": ["FE-101"],
+      "estimated_hours": 4.0,
+      "objectives": [
+        "Structure header, nav, main, section, and footer landmarks cleanly without div soup.",
+        "Build a responsive two-column profile and project showcase using Flexbox and CSS Grid.",
+        "Ensure keyboard focus outlines and descriptive alt text pass basic accessibility checks."
+      ],
+      "expected_outcomes": [
+        "A mobile-first responsive portfolio page with zero horizontal overflow at 375px.",
+        "Keyboard-navigable skip link and landmark hierarchy verified in browser DevTools."
+      ],
+      "description": "Apply semantic HTML5 and Flexbox/Grid fundamentals by shipping a clean personal portfolio page."
+    },
+    {
+      "project_id": "PRJ-FE-02",
+      "title": "Interactive Course Filter & Study Planner Widget",
+      "domain_id": "frontend_development",
+      "complexity_level": "intermediate",
+      "target_skills": [
+        "CSS Layout & Responsive Design",
+        "JavaScript Fundamentals & DOM"
+      ],
+      "prerequisite_courses": ["FE-102", "FE-202"],
+      "estimated_hours": 6.0,
+      "objectives": [
+        "Render filterable course cards dynamically from JSON data using DOM APIs.",
+        "Use event delegation for card bookmarking and completion toggles.",
+        "Persist weekly planner selections safely in browser storage."
+      ],
+      "expected_outcomes": [
+        "Live search and topic filter widget with smooth responsive card grid.",
+        "Clean modular JavaScript event handlers free of duplicate card listeners."
+      ],
+      "description": "Combine responsive CSS Grid cards with vanilla JavaScript DOM manipulation and event delegation."
+    },
+    {
+      "project_id": "PRJ-FE-03",
+      "title": "Async REST Data Explorer with AbortController",
+      "domain_id": "frontend_development",
+      "complexity_level": "intermediate",
+      "target_skills": [
+        "API Integration & Async State",
+        "Component Architecture (React)"
+      ],
+      "prerequisite_courses": ["FE-203", "FE-301"],
+      "estimated_hours": 8.0,
+      "objectives": [
+        "Implement debounced search queries backed by AbortController to prevent stale race conditions.",
+        "Render explicit loading, empty, retry-on-error, and populated states in React.",
+        "Decompose filters, result cards, and pagination into reusable typed components."
+      ],
+      "expected_outcomes": [
+        "Resilient React API explorer that handles HTTP 4xx/5xx responses gracefully.",
+        "Zero stale-response UI flickers during rapid typing."
+      ],
+      "description": "Build a fault-tolerant asynchronous React application that handles loading, cancellation, and error states."
+    },
+    {
+      "project_id": "PRJ-FE-04",
+      "title": "Core Web Vitals Optimized Learning Dashboard Capstone",
+      "domain_id": "frontend_development",
+      "complexity_level": "capstone",
+      "target_skills": [
+        "Semantic HTML & Accessibility",
+        "Component Architecture (React)",
+        "Testing & Web Performance"
+      ],
+      "prerequisite_courses": ["FE-201", "FE-301", "FE-302"],
+      "estimated_hours": 12.0,
+      "objectives": [
+        "Implement route-based lazy loading and image lazy-loading to minimize initial JS payload.",
+        "Audit CLS, LCP, and accessible dialog keyboard focus trapping.",
+        "Write automated unit/integration checks for primary user flows."
+      ],
+      "expected_outcomes": [
+        "Production-ready frontend capstone scoring >= 90 on Lighthouse Performance & Accessibility.",
+        "Documented before/after bundle and Core Web Vitals measurement report."
+      ],
+      "description": "Deliver a complete, accessible, performance-tuned frontend capstone ready for engineering interviews."
+    },
+    {
+      "project_id": "PRJ-UX-01",
+      "title": "Empathy Map & Onboarding Flow Audit",
+      "domain_id": "ui_ux_design",
+      "complexity_level": "starter",
+      "target_skills": [
+        "Design Thinking & User Research",
+        "Information Architecture & User Flows"
+      ],
+      "prerequisite_courses": ["UX-101"],
+      "estimated_hours": 4.0,
+      "objectives": [
+        "Synthesize 3 learner pain points into an empathy map and problem statement.",
+        "Diagram a simplified 3-step onboarding user flow applying Hick's Law.",
+        "Propose progressive disclosure improvements for secondary settings."
+      ],
+      "expected_outcomes": [
+        "Clean empathy map and before/after user flow diagram reducing decision friction.",
+        "Written rationale linking UX heuristics to concrete flow simplifications."
+      ],
+      "description": "Practice foundational UX discovery and information architecture on a realistic onboarding journey."
+    },
+    {
+      "project_id": "PRJ-UX-02",
+      "title": "Low-Fidelity Mobile Wireframe & Edge-State Kit",
+      "domain_id": "ui_ux_design",
+      "complexity_level": "intermediate",
+      "target_skills": [
+        "Wireframing & Low-Fidelity Prototyping",
+        "Information Architecture & User Flows"
+      ],
+      "prerequisite_courses": ["UX-102", "UX-103"],
+      "estimated_hours": 6.0,
+      "objectives": [
+        "Create grayscale Auto Layout wireframes in Figma for a 4-screen task flow.",
+        "Design explicit empty, loading, inline validation error, and confirmation states.",
+        "Connect clickable prototype transitions for early stakeholder walkthroughs."
+      ],
+      "expected_outcomes": [
+        "Interactive Figma wireframe prototype covering both happy path and error recovery.",
+        "Consistent responsive spacing rules across mobile and tablet frames."
+      ],
+      "description": "Build complete low-fidelity Figma prototypes that capture real edge states beyond happy paths."
+    },
+    {
+      "project_id": "PRJ-UX-03",
+      "title": "WCAG AA Tokenized Component Library",
+      "domain_id": "ui_ux_design",
+      "complexity_level": "intermediate",
+      "target_skills": [
+        "Visual Design, Typography & Color Systems",
+        "Design Systems & Component Libraries"
+      ],
+      "prerequisite_courses": ["UX-201", "UX-202"],
+      "estimated_hours": 8.0,
+      "objectives": [
+        "Define primitive and semantic color tokens passing >= 4.5:1 body text contrast.",
+        "Build reusable button, input, and alert variants with hover, focus, and error states.",
+        "Pair color feedback with clear icons and helper text for color-vision accessibility."
+      ],
+      "expected_outcomes": [
+        "Mini design system in Figma with documented semantic tokens and component variants.",
+        "Accessibility contrast verification checklist for light mode states."
+      ],
+      "description": "Architect an inclusive, token-driven component library ready for design-to-engineering handoff."
+    },
+    {
+      "project_id": "PRJ-UX-04",
+      "title": "End-to-End Usability Test & Portfolio Case Study Capstone",
+      "domain_id": "ui_ux_design",
+      "complexity_level": "capstone",
+      "target_skills": [
+        "Usability Testing & Accessibility (WCAG)",
+        "Design Systems & Component Libraries"
+      ],
+      "prerequisite_courses": ["UX-203", "UX-301", "UX-302"],
+      "estimated_hours": 12.0,
+      "objectives": [
+        "Author a non-leading task script and facilitate 3-5 moderated usability test sessions.",
+        "Prioritize findings in a severity x frequency matrix and iterate high-fidelity screens.",
+        "Publish a structured UX portfolio case study showing research insights and measurable fixes."
+      ],
+      "expected_outcomes": [
+        "Synthesized usability report with prioritized UX and WCAG fixes.",
+        "Complete portfolio-ready UI/UX case study demonstrating iterative product thinking."
+      ],
+      "description": "Run real usability testing and synthesize evidence-backed iterations into a capstone portfolio case study."
+    }
+  ]
+}
